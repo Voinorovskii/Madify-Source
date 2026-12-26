@@ -1,3 +1,5 @@
+<p align="right"><a href="README.md">English</a> · <a href="README.ru.md">Русский</a></p>
+
 <p align="center"><img src="assets/icon.png" width="112" alt="Madify icon"></p>
 
 <h1 align="center">Madify</h1>
